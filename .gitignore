@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Variables y secretos
+.env
+*.pem
+*.key
+
+# Visual Studio Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Archivos temporales
+*.log
+*.tmp
